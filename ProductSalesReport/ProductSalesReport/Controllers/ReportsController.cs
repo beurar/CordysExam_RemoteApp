@@ -18,17 +18,19 @@ namespace ProductSalesReport.Controllers
 
         // StoreDailyTotal
         [HttpGet]
-        public IActionResult StoreDailyTotal(int? storeId, int? month, int? year)
+        public IActionResult StoreDailyTotal(int? storeId, int? productId, int? month, int? year)
         {
             var vm = new StoreDailyTotalViewModel
             {
                 SelectedStoreId = storeId ?? 0,
+                SelectedProductId = productId ?? 0,
                 Month = month ?? DateTime.Today.Month,
                 Year = year ?? DateTime.Today.Year
             };
 
             // Populate dropdowns
             vm.PopulateStoreSelectList(_db.Stores.ToList());
+            vm.PopulateProductSelectList(_db.Products.ToList());
             vm.PopulateMonthYearLists();
 
             var firstOfMonth = new DateOnly(vm.Year, vm.Month, 1);
@@ -42,8 +44,12 @@ namespace ProductSalesReport.Controllers
             if (vm.SelectedStoreId != 0)
                 salesQuery = salesQuery.Where(s => s.StoreId == vm.SelectedStoreId);
 
+            if (vm.SelectedProductId != 0)
+                salesQuery = salesQuery.Where(s => s.ProductId == vm.SelectedProductId);
+
             salesQuery = salesQuery.Where(s => s.SaleDate >= firstOfMonth && s.SaleDate <= lastOfMonth);
 
+            // Calendar data
             vm.CalendarData = salesQuery
                 .GroupBy(s => s.SaleDate)
                 .Select(g => new CalendarDay
@@ -55,7 +61,7 @@ namespace ProductSalesReport.Controllers
 
             vm.MaxSalesForHeatmap = vm.CalendarData.Any() ? vm.CalendarData.Max(x => x.SalesCount) : 1;
 
-            // Populate the full sales table & subtotals if nothing selected
+            // Detailed sales for table
             vm.SalesForSelectedDayOrRange = salesQuery
                 .Select(s => new ProductSale
                 {
@@ -69,6 +75,7 @@ namespace ProductSalesReport.Controllers
                 })
                 .ToList();
 
+            // Product subtotals
             vm.ProductSubtotals = salesQuery
                 .GroupBy(s => s.Product.Description)
                 .Select(g => new ProductSubtotalVM
@@ -83,8 +90,9 @@ namespace ProductSalesReport.Controllers
             return View(vm);
         }
 
+
         [HttpGet]
-        public IActionResult GetSalesForDates(int? storeId, [FromQuery] List<DateOnly> dates, int? month, int? year)
+        public IActionResult GetSalesForDates(int? storeId, int? productId, [FromQuery] List<DateOnly> dates, int? month, int? year)
         {
             var query = _db.ProductSales
                 .Include(s => s.Product)
@@ -93,6 +101,9 @@ namespace ProductSalesReport.Controllers
 
             if (storeId.HasValue && storeId.Value != 0)
                 query = query.Where(s => s.StoreId == storeId.Value);
+
+            if (productId.HasValue && productId.Value != 0)
+                query = query.Where(s => s.ProductId == productId.Value);
 
             if (dates != null && dates.Any())
             {

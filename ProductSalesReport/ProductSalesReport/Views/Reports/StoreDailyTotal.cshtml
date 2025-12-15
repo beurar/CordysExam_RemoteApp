@@ -24,6 +24,16 @@
         </select>
     </div>
     <div class="col-md-4">
+        <label for="productId" class="form-label">Product</label>
+        <select id="productId"
+                name="productId"
+                class="form-select"
+                onchange="this.form.submit()"
+                asp-items="Model.ProductSelectList">
+        </select>
+    </div>
+
+    <div class="col-md-4">
         <label class="form-label">Month</label>
         <select name="month"
                 class="form-select"
@@ -82,7 +92,7 @@
 </div>
 
 <div class="sales-details mt-4 glass-container">
-    <h5 class="mt-4" id="sales-details-heading">Sales Details</h5>
+    <h5 class="mt-4" id="sales-reports-heading">Sales</h5>
 
     <table class="table table-striped table-hover table-bordered">
         <thead>
@@ -99,7 +109,7 @@
         </tbody>
     </table>
 
-    <h5 class="mt-4" id="sales-details-heading">Sales Details (All Sales for Selected Dates)</h5>
+    <h5 class="mt-4" id="sales-details-heading">Sales Details</h5>
     <table class="table table-striped table-hover table-bordered">
         <thead class="table-dark text-center">
             <tr>

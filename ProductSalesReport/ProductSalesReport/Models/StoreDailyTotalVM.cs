@@ -36,6 +36,18 @@ namespace ProductSalesReport.Models
         public SelectList MonthSelectList { get; set; }
         public SelectList YearSelectList { get; set; }
 
+        // Selected Product
+        public int? SelectedProductId { get; set; }
+        public SelectList ProductSelectList { get; set; } = new SelectList(Enumerable.Empty<Product>(), "ProductId", "Description");
+
+        public void PopulateProductSelectList(IEnumerable<Product> products)
+        {
+            var allProducts = new List<Product> { new Product { ProductId = 0, Description = "All Products" } };
+            allProducts.AddRange(products);
+            ProductSelectList = new SelectList(allProducts, "ProductId", "Description", SelectedProductId ?? 0);
+        }
+
+
         public void PopulateStoreSelectList(IEnumerable<Store> stores)
         {
             var allStores = new List<Store>

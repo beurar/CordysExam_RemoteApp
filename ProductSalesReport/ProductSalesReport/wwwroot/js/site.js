@@ -44,14 +44,32 @@ async function updateSalesDetails() {
     const tbodySales = document.getElementById("sales-details-body");
     const tbodySubtotals = document.getElementById("subtotals-body");
     const salesDetailsHeading = document.getElementById("sales-details-heading");
-    const storeId = document.getElementById("storeId").value;
+    const salesReportsHeading = document.getElementById("sales-reports-heading");
+    const storeSelect = document.getElementById("storeId");
+    const storeId = storeSelect.value;
+    const storeText = storeSelect.selectedOptions[0].text;
 
-    // Set heading for month or selected dates
-    salesDetailsHeading.textContent = getSalesHeading();
+    const productSelect = document.getElementById("productId");
+    const selectedProductId = parseInt(productSelect.value);
+    const productText = productSelect.selectedOptions[0].text;
 
+    const monthName = document.querySelector("select[name='month']").selectedOptions[0].text;
+    const year = document.querySelector("select[name='year']").value;
+
+    // === Set Sales Reports heading ===
+    if (!dates.length) {
+        salesReportsHeading.textContent = `Sales Report for ${storeText}${productText !== 'All Products' ? ' – ' + productText : ''} (Entire Month of ${monthName} ${year})`;
+    } else if (dates.length === 1) {
+        salesReportsHeading.textContent = `Sales Report for ${storeText}${productText !== 'All Products' ? ' – ' + productText : ''} (${formatDate(dates[0])})`;
+    } else {
+        salesReportsHeading.textContent = `Sales Report for ${storeText}${productText !== 'All Products' ? ' – ' + productText : ''} (${formatDate(dates[0])} – ${formatDate(dates[dates.length - 1])})`;
+    }
+
+    // === Fetch sales data ===
     const query = new URLSearchParams();
     dates.forEach(d => query.append("dates", d));
     if (storeId && storeId != "0") query.append("storeId", storeId);
+    if (selectedProductId && selectedProductId != 0) query.append("productId", selectedProductId);
 
     const response = await fetch("/Reports/GetSalesForDates?" + query.toString());
     const result = await response.json();
@@ -81,21 +99,54 @@ async function updateSalesDetails() {
                 tbodySales.querySelectorAll("tr").forEach(r => r.classList.remove("table-primary"));
                 if (selectedSaleId) row.classList.add("table-primary");
 
-                // Render subtotals and update heading for selected sale
                 renderSubtotals(subtotals, sales);
                 if (selectedSaleId) {
                     const sale = sales.find(s => s.id == selectedSaleId);
-                    if (sale) {
-                        salesDetailsHeading.textContent = `Sales Details (Sale #${sale.id} – ${sale.store}, ${sale.saleDate})`;
-                    }
+                    if (sale) salesDetailsHeading.textContent = `Sales Details (Sale #${sale.id} – ${sale.store}, ${sale.saleDate})`;
                 } else {
                     salesDetailsHeading.textContent = getSalesHeading();
                 }
+
+                dimNonSelectedProducts();
             });
         });
     }
 
     renderSubtotals(subtotals, sales);
+    salesDetailsHeading.textContent = getSalesHeading();
+
+    // === Dim non-selected products if a product is chosen ===
+    dimNonSelectedProducts();
+
+    // === Dim calendar days without sales for selected product ===
+    calendarDays.forEach(day => {
+        if (selectedProductId && productText !== 'All Products') {
+            const dayDate = day.dataset.date;
+            const daySales = sales.filter(s => s.saleDate === dayDate && s.product === productText);
+            day.style.opacity = daySales.length ? 1 : 0.4;
+        } else {
+            day.style.opacity = 1;
+        }
+    });
+}
+
+// Helper to dim non-selected products
+function dimNonSelectedProducts() {
+    const productSelect = document.getElementById("productId");
+    const selectedProductId = parseInt(productSelect.value);
+    const productText = productSelect.selectedOptions[0].text;
+
+    // Dim sales rows
+    document.querySelectorAll('tr.sales-row').forEach(row => {
+        const rowProduct = row.querySelector('td:first-child').textContent;
+        row.style.opacity = selectedProductId && productText !== 'All Products' && rowProduct !== productText ? 0.4 : 1;
+    });
+
+    // Dim subtotal rows
+    document.querySelectorAll('tr.subtotal-row').forEach(row => {
+        const rowProduct = row.querySelector('td:first-child').textContent;
+        row.style.opacity = selectedProductId && productText !== 'All Products' && rowProduct !== productText ? 0.4 : 1;
+    });
 }
 
 // Render subtotals and grand total
