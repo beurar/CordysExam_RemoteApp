@@ -1,0 +1,398 @@
+﻿/* ===== General Body & Layout ===== */
+body {
+    font-family: 'Roboto', sans-serif;
+    background: #0b0c10;
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* Canvas for dynamic network background */
+#network-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Glass container */
+.glass-container {
+    background: rgba(25, 25, 25, 0.6);
+    backdrop-filter: blur(8px) saturate(150%);
+    border-radius: 6px;
+    border: 1px solid rgba(255,165,0,0.3);
+    padding: 1rem;
+    box-shadow: 0 10px 30px rgba(255,140,0,0.15);
+    transition: all 0.3s ease-in-out;
+}
+
+/* Footer */
+footer {
+    background: rgba(0,0,0,0.4);
+    backdrop-filter: blur(8px);
+    padding: 15px 0;
+    text-align: center;
+    color: #ffb347;
+    border-top: 1px solid rgba(255,165,0,0.3);
+}
+
+/* ===== Navbar ===== */
+.navbar, .bg-glass {
+    background: rgba(25,25,25,0.5) !important;
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,165,0,0.25);
+}
+
+.navbar {
+    border-radius: 6px;
+    padding: 0.5rem 1rem;
+    box-shadow: 0 6px 20px rgba(255,140,0,0.15);
+}
+
+    .navbar .navbar-brand {
+        color: #ffa500;
+        font-weight: 500;
+        font-size: 1.5rem;
+        transition: all 0.3s ease;
+        border-bottom: 2px solid transparent;
+    }
+
+        .navbar .navbar-brand:hover {
+            color: #fff;
+            border-bottom: 2px solid #ffa500;
+        }
+
+    .navbar .nav-link {
+        background: rgba(35,35,35,0.7);
+        color: #fff;
+        font-weight: 500;
+        border-radius: 6px;
+        padding: 10px 20px;
+        margin: 0 5px;
+        transition: all 0.3s ease;
+        border: 1px solid rgba(255,165,0,0.4);
+    }
+
+        .navbar .nav-link:hover {
+            background: rgba(255,165,0,0.9);
+            color: #0b0c10;
+            transform: translateY(-2px);
+            box-shadow: 0 0 10px rgba(255,165,0,0.6);
+        }
+
+.navbar-collapse .nav-item {
+    margin-bottom: 0.5rem;
+}
+
+/* ===== Buttons ===== */
+.btn-custom {
+    background: rgba(35,35,35,0.7);
+    color: #fff;
+    border-radius: 6px;
+    padding: 10px 25px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255,165,0,0.5);
+}
+
+    .btn-custom:hover {
+        background: rgba(255,165,0,0.9);
+        color: #0b0c10;
+        transform: translateY(-2px);
+        box-shadow: 0 0 12px rgba(255,165,0,0.7);
+    }
+
+/* ===== Forms & Inputs ===== */
+form select, form input[type="date"], form input[type="text"], form input[type="number"] {
+    background: rgba(255,165,0,0.05);
+    color: #fff;
+    border: 1px solid rgba(255,165,0,0.4);
+    border-radius: 6px;
+    padding: 8px 15px;
+    margin-right: 10px;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+    form select:focus, form input:focus {
+        outline: none;
+        border-color: #ffa500;
+        box-shadow: 0 0 6px rgba(255,165,0,0.7);
+        background: rgba(255,165,0,0.15);
+    }
+
+/* ===== Headings ===== */
+h2 {
+    color: #ffa500;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    font-weight: 500;
+    border-bottom: 2px solid rgba(255,165,0,0.25);
+    padding-bottom: 5px;
+}
+
+h3 {
+    margin-top: 1rem;
+    font-weight: 500;
+    color: #fff;
+}
+
+/* ===== Calendar ===== */
+.calendar-container {
+    grid-template-columns: repeat(7, 1fr);
+    gap: 4px;
+}
+
+.calendar-day {
+    min-height: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    padding: 0.4rem 0.2rem;
+    border-radius: 4px;
+    background: rgba(50, 50, 50, 0.5);
+    color: #fff;
+    text-align: center;
+    user-select: none;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.2s ease;
+    border: 1px solid rgba(255,165,0,0.2);
+}
+
+    .calendar-day strong {
+        font-size: 1.2rem;
+    }
+
+    .calendar-day .sales-count {
+        font-weight: bold;
+        margin-top: 4px;
+        font-size: 0.9rem;
+        transition: all 0.3s ease;
+    }
+
+    .calendar-day.has-sales {
+        background-color: rgba(255,165,0,0.25);
+        color: #fff; /* white text */
+        border: 1px solid #ffa500;
+    }
+
+    .calendar-day.selected {
+        background-color: rgba(255,140,0,0.9);
+        border: 2px solid #ffa500;
+        box-shadow: 0 0 12px #ffa500;
+        color: #fff;
+    }
+
+    .calendar-day.has-sales.selected {
+        background-color: #ff9900;
+        color: #fff;
+        border: 2px solid #ffb347;
+    }
+
+    .calendar-day:hover {
+        transform: scale(1.05);
+        box-shadow: 0 0 8px #ffa500;
+    }
+
+    .calendar-day.has-sales:hover:not(.selected) {
+        background-color: rgba(255,165,0,0.5);
+        color: #fff;
+    }
+
+/* Month navigation */
+.month-nav {
+    background: rgba(50,50,50,0.5);
+    border: 1px solid rgba(255,165,0,0.3);
+    color: #fff;
+    font-size: 2rem;
+    font-weight: bold;
+    height: 100%;
+    width: 50px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    position: absolute;
+    top: 0;
+}
+
+    .month-nav:hover {
+        background: rgba(255,165,0,0.9);
+        color: #0b0c10;
+        box-shadow: 0 0 10px rgba(255,165,0,0.7);
+    }
+
+/* Calendar select */
+.calendar-select {
+    font-size: 0.9rem;
+    margin: 0 4px;
+    padding: 2px 6px;
+    border-radius: 4px;
+    background: rgba(255,165,0,0.05);
+    color: #fff;
+    border: 1px solid rgba(255,165,0,0.3);
+}
+
+    .calendar-select:focus {
+        outline: none;
+        border-color: #ffa500;
+    }
+
+/* ===== Sales Table ===== */
+.sales-details table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(25,25,25,0.6) !important;
+    border: 1px solid rgba(255,165,0,0.3);
+    transition: all 0.3s ease;
+    color: #fff !important;
+}
+
+.sales-details th, .sales-details td {
+    color: #fff !important;
+    padding: 12px 15px;
+    text-align: left;
+    border: 1px solid rgba(255,165,0,0.2);
+}
+
+.sales-details th {
+    background: rgba(40,40,40,0.7) !important;
+    border-bottom: 2px solid #ffa500;
+    text-align: center;
+}
+
+.sales-details tr:nth-child(even) {
+    background: rgba(255,165,0,0.05) !important;
+}
+
+.sales-details tr:hover {
+    background: rgba(255,165,0,0.15) !important;
+}
+
+.sales-row {
+    background: rgba(60,60,60,0.5) !important;
+    color: #fff !important;
+    cursor: pointer;
+    border: 1px solid rgba(255,165,0,0.2);
+    transition: all 0.3s ease;
+}
+
+    .sales-row:hover {
+        background: rgba(255,165,0,0.25) !important;
+        color: #0b0c10 !important;
+    }
+
+    /* ===== Highlight selected sales row ===== */
+    .sales-row.table-primary {
+        --bs-table-accent-bg: #ff9900 !important;
+        --bs-table-striped-bg: #ff9900;
+        --bs-table-hover-bg: #ff9900;
+        --bs-table-bg: #ff9900;
+        background-color: #ff9900 !important;
+        color: #0b0c10 !important;
+        font-weight: 600;
+        transform: scale(1.05) translateY(-2px);
+        box-shadow: 0 6px 18px rgba(255,165,0,0.9);
+        z-index: 1;
+    }
+
+    .sales-row.sales-selected > td {
+        background-color: #ff9900 !important;
+        color: #0b0c10 !important;
+    }
+
+    .sales-details table .sales-row.sales-selected {
+        --bs-table-accent-bg: #ff9900 !important;
+        background-color: #ff9900 !important;
+        color: #0b0c10 !important;
+    }
+
+
+
+/* Subtotal rows */
+.subtotal-row {
+    background: rgba(40,40,40,0.5) !important;
+    color: #fff !important;
+    border: 1px solid rgba(255,165,0,0.2);
+    transition: all 0.3s ease;
+}
+
+.subtotal-row:hover {
+    background: rgba(255,165,0,0.25) !important;
+    color: #0b0c10 !important;
+}
+
+/* ===== Styled dropdowns ===== */
+form select,
+.form-select,
+.store-multi {
+    background: rgba(35,35,35,0.6); /* dark base */
+    color: #fff;
+    border: 2px solid #ff9900; /* orange border */
+    border-radius: 6px;
+    padding: 8px 12px;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    appearance: none;
+    position: relative;
+}
+
+    /* Focus state */
+    form select:focus,
+    .form-select:focus,
+    .store-multi:focus {
+        outline: none;
+        border-color: #ffa500; /* brighter orange on focus */
+        box-shadow: 0 0 6px rgba(255,165,0,0.7);
+        background: rgba(255,165,0,0.15); /* subtle orange overlay */
+        color: #fff;
+    }
+
+    /* Hover state */
+    form select:hover,
+    .form-select:hover,
+    .store-multi:hover {
+        background: rgba(255,165,0,0.1); /* light orange overlay on hover */
+    }
+
+    /* Options inside the dropdown */
+    form select option,
+    .store-multi option {
+        background-color: rgba(35,35,35,0.95); /* dark inside */
+        color: #fff;
+    }
+
+        /* Selected option highlight */
+        form select option:checked,
+        .store-multi option:checked {
+            background-color: #ff9900; /* bright orange selection */
+            color: #0b0c10; /* dark text */
+        }
+
+        /* Hovering over options */
+        form select option:hover,
+        .store-multi option:hover {
+            background-color: rgba(255,165,0,0.5); /* glowing orange highlight */
+            color: #0b0c10;
+        }
+
+    /* Dropdown arrow */
+    form select::after,
+    .form-select::after {
+        content: "▼";
+        position: absolute;
+        right: 10px;
+        top: 50%;
+        transform: translateY(-50%);
+        pointer-events: none;
+        color: #ffa500;
+        font-size: 0.7rem;
+    }

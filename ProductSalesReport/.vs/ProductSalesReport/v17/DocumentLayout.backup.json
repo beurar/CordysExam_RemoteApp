@@ -1,0 +1,296 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|c:\\source\\cordysexam_remoteapp\\productsalesreport\\productsalesreport\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|solutionrelative:productsalesreport\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|c:\\source\\cordysexam_remoteapp\\productsalesreport\\productsalesreport\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|solutionrelative:productsalesreport\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|c:\\source\\cordysexam_remoteapp\\productsalesreport\\productsalesreport\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|solutionrelative:productsalesreport\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|c:\\source\\cordysexam_remoteapp\\productsalesreport\\productsalesreport\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|solutionrelative:productsalesreport\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|c:\\source\\cordysexam_remoteapp\\productsalesreport\\productsalesreport\\models\\store.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|solutionrelative:productsalesreport\\models\\store.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|c:\\source\\cordysexam_remoteapp\\productsalesreport\\productsalesreport\\models\\storedailytotalvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|solutionrelative:productsalesreport\\models\\storedailytotalvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|c:\\source\\cordysexam_remoteapp\\productsalesreport\\productsalesreport\\views\\reports\\storedailytotal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|solutionrelative:productsalesreport\\views\\reports\\storedailytotal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|c:\\source\\cordysexam_remoteapp\\productsalesreport\\productsalesreport\\wwwroot\\js\\network-bg.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|solutionrelative:productsalesreport\\wwwroot\\js\\network-bg.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|c:\\source\\cordysexam_remoteapp\\productsalesreport\\productsalesreport\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|solutionrelative:productsalesreport\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|c:\\source\\cordysexam_remoteapp\\productsalesreport\\productsalesreport\\models\\productsalesdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|solutionrelative:productsalesreport\\models\\productsalesdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|c:\\source\\cordysexam_remoteapp\\productsalesreport\\productsalesreport\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|solutionrelative:productsalesreport\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|c:\\source\\cordysexam_remoteapp\\productsalesreport\\productsalesreport\\models\\productsale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|solutionrelative:productsalesreport\\models\\productsale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|c:\\source\\cordysexam_remoteapp\\productsalesreport\\productsalesreport\\productsalesreport.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|solutionrelative:productsalesreport\\productsalesreport.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|c:\\source\\cordysexam_remoteapp\\productsalesreport\\productsalesreport\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|solutionrelative:productsalesreport\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|c:\\source\\cordysexam_remoteapp\\productsalesreport\\productsalesreport\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|solutionrelative:productsalesreport\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|c:\\source\\cordysexam_remoteapp\\productsalesreport\\productsalesreport\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8341FD5A-CE4A-424A-802F-A81619A61596}|ProductSalesReport\\ProductSalesReport.csproj|solutionrelative:productsalesreport\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "network-bg.js",
+              "DocumentMoniker": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\wwwroot\\js\\network-bg.js",
+              "RelativeDocumentMoniker": "ProductSalesReport\\wwwroot\\js\\network-bg.js",
+              "ToolTip": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\wwwroot\\js\\network-bg.js",
+              "RelativeToolTip": "ProductSalesReport\\wwwroot\\js\\network-bg.js",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAqwFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-15T00:47:36.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "ProductSalesReport\\wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "ProductSalesReport\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-15T00:07:27.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StoreDailyTotal.cshtml",
+              "DocumentMoniker": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\Views\\Reports\\StoreDailyTotal.cshtml",
+              "RelativeDocumentMoniker": "ProductSalesReport\\Views\\Reports\\StoreDailyTotal.cshtml",
+              "ToolTip": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\Views\\Reports\\StoreDailyTotal.cshtml",
+              "RelativeToolTip": "ProductSalesReport\\Views\\Reports\\StoreDailyTotal.cshtml",
+              "ViewState": "AgIAAGIAAAAAAAAAAADwv4AAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T18:03:43.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Store.cs",
+              "DocumentMoniker": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\Models\\Store.cs",
+              "RelativeDocumentMoniker": "ProductSalesReport\\Models\\Store.cs",
+              "ToolTip": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\Models\\Store.cs",
+              "RelativeToolTip": "ProductSalesReport\\Models\\Store.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T21:27:00.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductSale.cs",
+              "DocumentMoniker": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\Models\\ProductSale.cs",
+              "RelativeDocumentMoniker": "ProductSalesReport\\Models\\ProductSale.cs",
+              "ToolTip": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\Models\\ProductSale.cs",
+              "RelativeToolTip": "ProductSalesReport\\Models\\ProductSale.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA5wA8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T19:36:25.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ProductSalesReport\\Models\\Product.cs",
+              "ToolTip": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\Models\\Product.cs",
+              "RelativeToolTip": "ProductSalesReport\\Models\\Product.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T19:25:45.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProductSalesReport\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ProductSalesReport\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T18:40:23.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "ProductSalesReport\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "ProductSalesReport\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAHABAAAAAAAAAAAwwI4BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-14T18:33:57.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ProductSalesReport\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ProductSalesReport\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T18:21:02.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductSalesDbContext.cs",
+              "DocumentMoniker": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\Models\\ProductSalesDbContext.cs",
+              "RelativeDocumentMoniker": "ProductSalesReport\\Models\\ProductSalesDbContext.cs",
+              "ToolTip": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\Models\\ProductSalesDbContext.cs",
+              "RelativeToolTip": "ProductSalesReport\\Models\\ProductSalesDbContext.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAgwCIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T18:17:04.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ProductSalesReport\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ProductSalesReport\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABkAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T18:07:32.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StoreDailyTotalVM.cs",
+              "DocumentMoniker": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\Models\\StoreDailyTotalVM.cs",
+              "RelativeDocumentMoniker": "ProductSalesReport\\Models\\StoreDailyTotalVM.cs",
+              "ToolTip": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\Models\\StoreDailyTotalVM.cs",
+              "RelativeToolTip": "ProductSalesReport\\Models\\StoreDailyTotalVM.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAcwFAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T18:01:34.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ReportsController.cs",
+              "DocumentMoniker": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\Controllers\\ReportsController.cs",
+              "RelativeDocumentMoniker": "ProductSalesReport\\Controllers\\ReportsController.cs",
+              "ToolTip": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\Controllers\\ReportsController.cs",
+              "RelativeToolTip": "ProductSalesReport\\Controllers\\ReportsController.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAUwIgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T17:59:25.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\Program.cs",
+              "RelativeDocumentMoniker": "ProductSalesReport\\Program.cs",
+              "ToolTip": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\Program.cs",
+              "RelativeToolTip": "ProductSalesReport\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T17:56:11.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductSalesReport",
+              "DocumentMoniker": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\ProductSalesReport.csproj",
+              "RelativeDocumentMoniker": "ProductSalesReport\\ProductSalesReport.csproj",
+              "ToolTip": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\ProductSalesReport.csproj",
+              "RelativeToolTip": "ProductSalesReport\\ProductSalesReport.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-14T17:55:08.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\appsettings.json",
+              "RelativeDocumentMoniker": "ProductSalesReport\\appsettings.json",
+              "ToolTip": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\appsettings.json",
+              "RelativeToolTip": "ProductSalesReport\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-14T17:52:07.568Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
