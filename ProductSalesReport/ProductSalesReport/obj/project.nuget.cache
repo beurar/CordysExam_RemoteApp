@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "GKkGjDK530o=",
+  "dgSpecHash": "7F2dhY6KSg4=",
   "success": true,
-  "projectFilePath": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\ProductSalesReport.csproj",
+  "projectFilePath": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\ReportApp.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\beura\\.nuget\\packages\\azure.core\\1.25.0\\azure.core.1.25.0.nupkg.sha512",
     "C:\\Users\\beura\\.nuget\\packages\\azure.identity\\1.7.0\\azure.identity.1.7.0.nupkg.sha512",

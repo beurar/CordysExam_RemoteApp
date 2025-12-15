@@ -4022,9 +4022,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\ProductSalesReport.csproj",
-      "projectName": "ProductSalesReport",
-      "projectPath": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\ProductSalesReport.csproj",
+      "projectUniqueName": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\ReportApp.csproj",
+      "projectName": "ReportApp",
+      "projectPath": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\ReportApp.csproj",
       "packagesPath": "C:\\Users\\beura\\.nuget\\packages\\",
       "outputPath": "C:\\Source\\CordysExam_RemoteApp\\ProductSalesReport\\ProductSalesReport\\obj\\",
       "projectStyle": "PackageReference",

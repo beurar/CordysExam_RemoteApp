@@ -1,9 +1,9 @@
-C:\Source\CordysExam_RemoteApp\ProductSalesReport\ProductSalesReport\obj\Release\net8.0\PubTmp\Out\ProductSalesReport.exe
+C:\Source\CordysExam_RemoteApp\ProductSalesReport\ProductSalesReport\obj\Release\net8.0\PubTmp\Out\ReportApp.exe
 C:\Source\CordysExam_RemoteApp\ProductSalesReport\ProductSalesReport\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
 C:\Source\CordysExam_RemoteApp\ProductSalesReport\ProductSalesReport\obj\Release\net8.0\PubTmp\Out\appsettings.json
-C:\Source\CordysExam_RemoteApp\ProductSalesReport\ProductSalesReport\obj\Release\net8.0\PubTmp\Out\ProductSalesReport.dll
-C:\Source\CordysExam_RemoteApp\ProductSalesReport\ProductSalesReport\obj\Release\net8.0\PubTmp\Out\ProductSalesReport.runtimeconfig.json
-C:\Source\CordysExam_RemoteApp\ProductSalesReport\ProductSalesReport\obj\Release\net8.0\PubTmp\Out\ProductSalesReport.pdb
+C:\Source\CordysExam_RemoteApp\ProductSalesReport\ProductSalesReport\obj\Release\net8.0\PubTmp\Out\ReportApp.dll
+C:\Source\CordysExam_RemoteApp\ProductSalesReport\ProductSalesReport\obj\Release\net8.0\PubTmp\Out\ReportApp.runtimeconfig.json
+C:\Source\CordysExam_RemoteApp\ProductSalesReport\ProductSalesReport\obj\Release\net8.0\PubTmp\Out\ReportApp.pdb
 C:\Source\CordysExam_RemoteApp\ProductSalesReport\ProductSalesReport\obj\Release\net8.0\PubTmp\Out\Azure.Core.dll
 C:\Source\CordysExam_RemoteApp\ProductSalesReport\ProductSalesReport\obj\Release\net8.0\PubTmp\Out\Azure.Identity.dll
 C:\Source\CordysExam_RemoteApp\ProductSalesReport\ProductSalesReport\obj\Release\net8.0\PubTmp\Out\Microsoft.Bcl.AsyncInterfaces.dll
@@ -42,4 +42,4 @@ C:\Source\CordysExam_RemoteApp\ProductSalesReport\ProductSalesReport\obj\Release
 C:\Source\CordysExam_RemoteApp\ProductSalesReport\ProductSalesReport\obj\Release\net8.0\PubTmp\Out\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
 C:\Source\CordysExam_RemoteApp\ProductSalesReport\ProductSalesReport\obj\Release\net8.0\PubTmp\Out\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
 C:\Source\CordysExam_RemoteApp\ProductSalesReport\ProductSalesReport\obj\Release\net8.0\PubTmp\Out\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
-C:\Source\CordysExam_RemoteApp\ProductSalesReport\ProductSalesReport\obj\Release\net8.0\PubTmp\Out\ProductSalesReport.deps.json
+C:\Source\CordysExam_RemoteApp\ProductSalesReport\ProductSalesReport\obj\Release\net8.0\PubTmp\Out\ReportApp.deps.json
